@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    // Layout de Arquivos
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Configurações de Ambiente (CORRIGIDO AQUI)
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "target": "esnext",
+    "lib": ["esnext"],
+    "types": ["node"],
+
+    // Mapas e Declarações
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Checagem de Tipos Estrita
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "strict": true,
+    
+    // Opções Recomendadas
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  },
+  "ts-node": {
+    "esm": true,
+    "experimentalSpecifierResolution": "node"
+  },
+  "include": ["src/**/*"]
+}
